@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cultura Otomí en Temoaya</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS externo -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+
+
+<header class="text-center">
+    <div class="container">
+        <h1>Cultura Otomí en Temoaya</h1>
+        <p>Jiquipilco el Viejo</p>
+    </div>
+</header>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">Otomí</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#historia">Historia</a></li>
+                <li class="nav-item"><a class="nav-link" href="#tradiciones">Tradiciones</a></li>
+                <li class="nav-item"><a class="nav-link" href="#artesanias">Artesanías</a></li>
+                <li class="nav-item"><a class="nav-link" href="#gastronomia">Gastronomía</a></li>
+                <li class="nav-item"><a class="nav-link" href="#vestimenta">Vestimenta</a></li>
+                <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+                
+            </ul>
+        </div>
+    </div>
+</nav>
+
+-------
+<!-- TRADUCTOR OTOMÍ -->
+
+<section id="traductor" class="bg-light">
+    <div class="container">
+        <h2>Lengua Otomí (Traductor interactivo)</h2>
+        <p>Escribe una palabra en otomí o español:</p>
+
+        <div class="row g-2">
+            <div class="col-md-5">
+                <input type="text" id="entrada" class="form-control" placeholder="Ej: kamadi / gracias">
+            </div>
+
+            <div class="col-md-3">
+                <select id="direccion" class="form-select">
+                    <option value="otomi-es">Otomí → Español</option>
+                    <option value="es-otomi">Español → Otomí</option>
+                </select>
+            </div>
+
+            <div class="col-md-2">
+                <button class="btn btn-success w-100" onclick="traducir()">Traducir</button>
+            </div>
+
+            <div class="col-md-2">
+                <button class="btn btn-secondary w-100" onclick="hablar()">🔊 Audio</button>
+            </div>
+        </div>
+
+        <div class="mt-4">
+            <h4>Resultado:</h4>
+            <p id="resultado" class="fw-bold text-success"></p>
+        </div>
+    </div>
+</section>
+
+<!-- FORMULARIO -->
+<section id="formulario" class="bg-light">
+    <div class="container">
+    <h4>Agregar nueva palabra</h4>
+
+    <div class="row g-2">
+        <div class="col-md-4">
+            <input type="text" id="nuevaOtomi" class="form-control" placeholder="Otomí">
+        </div>
+
+        <div class="col-md-4">
+            <input type="text" id="nuevoEspanol" class="form-control" placeholder="Español">
+        </div>
+
+        <div class="col-md-4">
+            <button class="btn btn-primary w-100" onclick="agregarPalabra()">Guardar</button>
+        </div>
+    </div>
+    </div>
+</section>
+---------
+<section id="historia" class="container">
+    <h2>Historia</h2>
+    <p>Temoaya es uno de los principales centros de la cultura otomí en México...</p>
+</section>
+
+<section id="tradiciones" class="bg-light">
+    <div class="container">
+        <h2>Tradiciones</h2>
+        <p>Danzas, rituales y festividades reflejan su identidad cultural...</p>
+    </div>
+</section>
+
+<section id="artesanias" class="container">
+    <h2>Artesanías</h2>
+    <p>Los tapetes de lana son reconocidos internacionalmente...</p>
+</section>
+
+<section id="gastronomia" class="bg-light">
+    <div class="container">
+        <h2>Gastronomía</h2>
+        <ul>
+            <li>Tamales</li>
+            <li>Atole</li>
+            <li>Barbacoa</li>
+            <li>Hongos y quelites</li>
+        </ul>
+    </div>
+</section>
+
+<section id="vestimenta" class="container">
+    <h2>Vestimenta</h2>
+    <p>Destaca por sus bordados coloridos y prendas tradicionales...</p>
+    <div class="row g-2">
+            <div class="col-md-6">
+                <img src="img/vestimenta.jpeg"  class="img-fluid gallery-img1">
+            </div>
+
+            <div class="col-md-6">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+                tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+                quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+                consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+                cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+                proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            </div>
+
+            
+</section>
+
+<!-- GALERÍA -->
+<!-- GALERÍA CON MODAL -->
+<section id="galeria" class="bg-light">
+    <div class="container">
+        <h2>Galería</h2>
+
+        <div class="row g-3">
+            <div class="col-md-4">
+                <img src="img/temoaya.webp" 
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+            <div class="col-md-4">
+                <img src="img/temoaya.webp"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+            <div class="col-md-4">
+                <img src="img/temoaya.webp"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<footer>
+    <p>&copy; 2026 Cultura Otomí</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
